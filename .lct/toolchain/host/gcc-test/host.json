@@ -1,0 +1,24 @@
+{
+  "c": "$LCT_GCC_ROOT/bin/gcc.exe",
+  "cxx": "$LCT_GCC_ROOT/bin/g++.exe",
+  "kind": "gcc",
+  "version": "95_32",
+  "system_includes": {
+    "c": [
+      "$LCT_GCC_ROOT/lib/gcc/i686-w64-mingw32/9.5.0/include",
+      "$LCT_GCC_ROOT/include",
+      "$LCT_GCC_ROOT/lib/gcc/i686-w64-mingw32/9.5.0/include-fixed",
+      "$LCT_GCC_ROOT/i686-w64-mingw32/include"
+    ],
+    "cxx": [
+      "$LCT_GCC_ROOT/include/c++/9.5.0",
+      "$LCT_GCC_ROOT/include/c++/9.5.0/i686-w64-mingw32",
+      "$LCT_GCC_ROOT/include/c++/9.5.0/backward",
+      "$LCT_GCC_ROOT/lib/gcc/i686-w64-mingw32/9.5.0/include",
+      "$LCT_GCC_ROOT/include",
+      "$LCT_GCC_ROOT/lib/gcc/i686-w64-mingw32/9.5.0/include-fixed",
+      "$LCT_GCC_ROOT/i686-w64-mingw32/include"
+    ]
+  },
+  "environment_script": "$SRC/.lct/toolchain/host/gcc-test/environment.cmd"
+}

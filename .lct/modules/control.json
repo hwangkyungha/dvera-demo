@@ -19,7 +19,7 @@
   "compile_groups": [
     {
       "language": "c",
-      "conf": "$SRC/.lct/toolchain/GCC 9.5 (32bit).conf",
+      "conf": "$SRC/.lct/toolchain/target/mingw-gcc/parser.c.conf",
       "flags": [
         "-std=c99"
       ],
