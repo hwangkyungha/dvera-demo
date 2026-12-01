@@ -1,0 +1,13 @@
+/workspace/
+/ct-workspace/
+/ct-open.lock
+/user_stop.dat
+/capture/*/
+!/capture/wrappers/
+/capture/wrappers/.*.new-*/
+/capture/wrappers/.*.old-*/
+/capture/wrappers/*/.wrapper.config.json-*.pending
+/teu/.pending/
+/teu/*/.prune-*-*/
+/teu/*/.test-tmp-*-*
+/teu/*/stubs/user/.stub-tmp-*-*

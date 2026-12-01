@@ -1,0 +1,13 @@
+# DVERA project options shared by product skills and commands.
+# Each [skill-name] section contains options owned by that skill.
+# A commented key is unset; the agent asks when its option is first needed.
+# Write an active key with a value after the user decides.
+# Leave a commented empty key when a user decision is still needed.
+
+[dvera-sync-assets]
+# Ask for max_rounds when test or stub correction first becomes necessary.
+# Exclude the initial verification; count each correction and re-verification as one round.
+# 0 allows verification and review without Agent source correction.
+# Suggested answer when asking: 2 rounds. This is not an applied default.
+# Ask the user for a non-negative integer before saving this option.
+  max_rounds = 2

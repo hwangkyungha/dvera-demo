@@ -1,0 +1,110 @@
+{
+  "schema_version": "0.3",
+  "kind": "ct_test",
+  "id": "cbt-s55b06bw",
+  "modules": [
+    "control"
+  ],
+  "dependency_modules": [],
+  "link": {
+    "flags": [],
+    "search_dirs": [],
+    "libs": []
+  },
+  "test_files": [
+    "$SRC/.lct/teu/cbt-s55b06bw/tests/control_value_test_1.json"
+  ],
+  "stubs": {
+    "build": [],
+    "user": [
+      {
+        "key": "7604555535733975640",
+        "file": "$SRC/.lct/teu/cbt-s55b06bw/stubs/user/read_sensor_25_1_442710744_20261030121422_5.c",
+        "module_id": "control",
+        "signature_hash": "442710744",
+        "function": {
+          "module_id": "control",
+          "tu_id": 1,
+          "signature": "read_sensor(signed int)"
+        }
+      },
+      {
+        "key": "11439942976867901506",
+        "file": "$SRC/.lct/teu/cbt-s55b06bw/stubs/user/read_sensor_2_1_442710744_20261030115624_5.c",
+        "module_id": "control",
+        "signature_hash": "442710744",
+        "function": {
+          "module_id": "control",
+          "tu_id": 1,
+          "signature": "read_sensor(signed int)"
+        }
+      },
+      {
+        "key": "15924137178165532686",
+        "file": "$SRC/.lct/teu/cbt-s55b06bw/stubs/user/read_sensor_30_1_442710744_20261030121839_5.c",
+        "module_id": "control",
+        "signature_hash": "442710744",
+        "function": {
+          "module_id": "control",
+          "tu_id": 1,
+          "signature": "read_sensor(signed int)"
+        }
+      },
+      {
+        "key": "13186702032994693137",
+        "file": "$SRC/.lct/teu/cbt-s55b06bw/stubs/user/read_sensor_31_1_442710744_20261030121914_5.c",
+        "module_id": "control",
+        "signature_hash": "442710744",
+        "function": {
+          "module_id": "control",
+          "tu_id": 1,
+          "signature": "read_sensor(signed int)"
+        }
+      },
+      {
+        "key": "6297347157144433891",
+        "file": "$SRC/.lct/teu/cbt-s55b06bw/stubs/user/read_sensor_32_1_442710744_20261030121957_5.c",
+        "module_id": "control",
+        "signature_hash": "442710744",
+        "function": {
+          "module_id": "control",
+          "tu_id": 1,
+          "signature": "read_sensor(signed int)"
+        }
+      },
+      {
+        "key": "16320083961396509372",
+        "file": "$SRC/.lct/teu/cbt-s55b06bw/stubs/user/read_sensor_33_1_442710744_20261030121959_5.c",
+        "module_id": "control",
+        "signature_hash": "442710744",
+        "function": {
+          "module_id": "control",
+          "tu_id": 1,
+          "signature": "read_sensor(signed int)"
+        }
+      },
+      {
+        "key": "17585147474801483421",
+        "file": "$SRC/.lct/teu/cbt-s55b06bw/stubs/user/read_sensor_36_1_442710744_20261030122011_5.c",
+        "module_id": "control",
+        "signature_hash": "442710744",
+        "function": {
+          "module_id": "control",
+          "tu_id": 1,
+          "signature": "read_sensor(signed int)"
+        }
+      },
+      {
+        "key": "6806170319883619883",
+        "file": "$SRC/.lct/teu/cbt-s55b06bw/stubs/user/read_sensor_3_1_442710744_20261030115628_5.c",
+        "module_id": "control",
+        "signature_hash": "442710744",
+        "function": {
+          "module_id": "control",
+          "tu_id": 1,
+          "signature": "read_sensor(signed int)"
+        }
+      }
+    ]
+  }
+}

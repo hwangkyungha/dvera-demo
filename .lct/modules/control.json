@@ -1,0 +1,35 @@
+{
+  "includes": [
+    "$SRC/src"
+  ],
+  "system_includes": [
+    "$LCT_GCC_ROOT/lib/gcc/i686-w64-mingw32/9.5.0/include",
+    "$LCT_GCC_ROOT/lib/gcc/i686-w64-mingw32/9.5.0/include-fixed",
+    "$LCT_GCC_ROOT/i686-w64-mingw32/include"
+  ],
+  "defines": [
+    "_X86_=1"
+  ],
+  "undefines": [],
+  "link": {
+    "flags": [],
+    "search_dirs": [],
+    "libs": []
+  },
+  "compile_groups": [
+    {
+      "language": "c",
+      "conf": "$SRC/.lct/toolchain/GCC 9.5 (32bit).conf",
+      "flags": [
+        "-std=c99"
+      ],
+      "sources": [
+        {
+          "tu_id": 1,
+          "path": "$SRC/src/control.c"
+        }
+      ]
+    }
+  ],
+  "id": "control"
+}

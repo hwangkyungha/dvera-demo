@@ -1,0 +1,17 @@
+{
+  "kind": "requirement_based",
+  "test_file": "$SRC/.lct/teu/cbt-s55b06bw/tests/control_value_test_1.c",
+  "linked_translation_unit": {
+    "module_id": "control",
+    "tu_id": 1
+  },
+  "representative": {
+    "ref": {
+      "module_id": "control",
+      "tu_id": 1,
+      "signature": "control_value(signed int)"
+    },
+    "signature": "control_value(signed int)"
+  },
+  "related": []
+}
