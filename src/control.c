@@ -6,5 +6,5 @@ int read_sensor(int channel) {
 
 int control_value(int channel) {
     if (channel < 0) return 0;
-    return read_sensor(channel) + 5;
+    return read_sensor(channel) + 4;
 }
